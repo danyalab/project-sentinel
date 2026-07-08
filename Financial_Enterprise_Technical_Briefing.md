@@ -1,7 +1,6 @@
-# FINANCIAL ENTERPRISE TECHNICAL BRIEFING: Observability, Artificial Intelligence, and Enterprise Systems Architecture
-**Document Reference:** FIN-TECH-2026-07-08  
-**Author:** Danya Ou (AI Platform & Observability Engineer Portfolio Project)  
-**Target Audience:** Technical Recruiters, Engineering Leaders, & AI Startup Teams  
+# Financial Enterprise Technical Briefing: Observability, AI, and Enterprise Systems Architecture
+
+*A technical writeup by Danya Ou on evaluating, observing, and securing LLM and agent systems in a financial-enterprise context. This is written analysis and proposed architecture — see the [repo README](README.md) for context.*
 
 ---
 
@@ -279,12 +278,5 @@ Based on this comprehensive synthesis, the Enterprise should execute the followi
 4.  **Transition to a Hybrid Multi-Model Infrastructure:** Deploy small, specialized open-weight models (e.g., Llama-3-8B fine-tuned via LoRA) on local, private clouds to process standard data extractions, routing only complex, long-horizon tasks to high-latency, expensive reasoning models like o1.
 
 ---
-**End of Briefing.**  
 
-### 💡 Portfolio Project Context
-This blueprint serves as a technical showcase demonstrating deep architectural knowledge across:
-*   **LLM Evaluation & Alignment Pipelines:** Formulating mathematical baselines (KL Divergence, Mahalanobis Distance, MAPE) and probing for hidden model behavior (ELK, linear probes).
-*   **AI Infrastructure & Inference-Time Scaling:** Designing low-latency routing, open-weight vs. closed API gradients, and hybrid compute strategies.
-*   **Production SRE & High-Cardinality Observability:** Structuring canonical wide events, isolating agent routing loops, and instrumenting granular client-side telemetry.
-
-*If you are an AI startup looking for an engineer with a strong grasp of both AI safety research and production-grade infrastructure, I'd love to connect!*
+*This briefing spans LLM evaluation and alignment pipelines (mathematical baselines via KL-divergence, Mahalanobis distance, and MAPE; hidden-behavior probing via ELK and linear probes), AI infrastructure and inference-time scaling (low-latency routing, open-weight vs. closed-API tradeoffs, hybrid compute), and production observability (canonical wide events, agent routing isolation, client-side telemetry).*
