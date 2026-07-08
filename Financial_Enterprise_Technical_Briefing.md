@@ -1,6 +1,6 @@
 # Financial Enterprise Technical Briefing: Observability, AI, and Enterprise Systems Architecture
 
-*A technical writeup by Danya Ou on evaluating, observing, and securing LLM and agent systems in a financial-enterprise context. This is written analysis and proposed architecture — see the [repo README](README.md) for context.*
+*A technical writeup by Danya Wang on evaluating, observing, and securing LLM and agent systems in a financial-enterprise context. This is the written design and methodology behind the work — see the [repo README](README.md) for context.*
 
 ---
 

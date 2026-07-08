@@ -2,7 +2,7 @@
 
 A collection of **in-depth technical briefings** on how a financial enterprise (think investment banking) can evaluate, observe, and secure large-language-model and agent systems in production.
 
-> **What this repo is:** written technical analysis and proposed system designs — not a codebase. There's nothing to run here. It's a portfolio of my thinking on AI evaluation, observability, and safety, applied to a high-stakes, regulated domain. *"Project Sentinel"* is the name of an evaluation pipeline **proposed and specified** in these documents, not shipped software.
+> **What this repo is:** the public **methodology writeup** behind this work — the design, math, and architecture, not the implementation. There's no code to run here; the systems it describes (including *Project Sentinel*, the LLM evaluation framework) were built in a private/internal environment, and this repo is the written specification of how and why.
 
 If you're looking for my working code, see my other repositories (e.g. an autonomous [beef-agent](https://github.com/danyalab/beef-agent) research pipeline and a [book-finder](https://github.com/danyalab/book-finder) Slack bot). This repo is where I work through the *design and measurement* problems those systems raise.
 
@@ -27,4 +27,4 @@ If you're looking for my working code, see my other repositories (e.g. an autono
 
 ---
 
-*Written by Danya Ou. Grounded in published work including FinQA (Chen et al., 2021) and TAT-QA (Zhu et al., 2021), and in current AI-safety and observability practice.*
+*Written by Danya Wang. Grounded in published work including FinQA (Chen et al., 2021) and TAT-QA (Zhu et al., 2021), and in current AI-safety and observability practice.*
