@@ -27,4 +27,4 @@ If you're looking for my working code, see my other repositories (e.g. an autono
 
 ---
 
-*Written by Danya Wang. Grounded in published work including FinQA (Chen et al., 2021) and TAT-QA (Zhu et al., 2021), and in current AI-safety and observability practice.*
+*Written by Danya Ou. Grounded in published work including FinQA (Chen et al., 2021) and TAT-QA (Zhu et al., 2021), and in current AI-safety and observability practice.*
